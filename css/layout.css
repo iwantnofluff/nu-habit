@@ -28,6 +28,11 @@
   background: var(--color-surface-subtle);
 }
 
+.section--brand {
+  background: var(--color-orange);
+  color: var(--color-paper);
+}
+
 .section-head {
   text-align: center;
   max-width: 640px;
@@ -47,6 +52,18 @@
 
 .section--dark .section-head p {
   color: rgba(255, 255, 255, 0.7);
+}
+
+.section--brand .section-head p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.section--brand .eyebrow {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.section--brand .icon-row__note {
+  color: rgba(255, 255, 255, 0.75);
 }
 
 .grid {
